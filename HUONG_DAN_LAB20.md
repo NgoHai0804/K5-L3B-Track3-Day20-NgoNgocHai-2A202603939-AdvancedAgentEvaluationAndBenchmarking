@@ -126,15 +126,11 @@ viết detector để bạn hiểu dữ liệu thật.
 Chọn ứng viên nhanh (dán vào PowerShell):
 
 ```powershell
-python - <<'PY'
-import json
-rows=[json.loads(l) for l in open('calibration/retail_60_trajectories.jsonl',encoding='utf-8')]
-fails=[r['trajectory_id'] for r in rows if r['raw_status']=='fail']
-short_pass=[r['trajectory_id'] for r in rows if r['raw_status']=='pass'
-            and sum(m['role']=='user' for m in r['messages'])<=2]
-print('FAIL:',fails[:10]); print('PASS<=2 turn:',short_pass[:10])
-PY
+.\.venv\Scripts\python.exe -c "import json; rows=[json.loads(l) for l in open('calibration/retail_60_trajectories.jsonl',encoding='utf-8')]; print('FAIL:',[r['trajectory_id'] for r in rows if r['raw_status']=='fail'][:10]); print('PASS<=2 turn:',[r['trajectory_id'] for r in rows if r['raw_status']=='pass' and sum(m['role']=='user' for m in r['messages'])<=2][:10])"
 ```
+
+> Lưu ý: PowerShell không hỗ trợ heredoc `python - <<'PY'`; dùng `python -c "..."` như trên
+> hoặc ghi script tạm rồi chạy. Nhớ dùng `.\.venv\Scripts\python.exe` sau khi đã tạo venv.
 
 - [x] Đã đọc tay **tối thiểu 5 trajectory**.
 - [x] Trong đó có **≥ 2 ca FAIL** và **≥ 1 ca PASS có ≤ 2 user turn**.

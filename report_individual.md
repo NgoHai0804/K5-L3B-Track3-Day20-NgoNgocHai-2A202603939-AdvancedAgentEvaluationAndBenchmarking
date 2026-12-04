@@ -1,6 +1,6 @@
 # Report C-M1 — NgoNgocHai-2A202603939
 
-Frozen at `2026-12-04T12:24:19+07:00` · benchmark `tau2-bench-retail` @ `7c1e4b9a2f05` · harness `b2847df47bca` (git, dirty=False)
+Frozen at `2026-12-04T18:56:48+07:00` · benchmark `tau2-bench-retail` @ `7c1e4b9a2f05` · harness `0d0fda5be6c5` (git, dirty=False)
 
 ## 0. Pre-flight
 - Benchmark pin verified: **True** (tree `f41886b8be0205b2…`)

@@ -38,7 +38,7 @@ trước khi viết detector. Mỗi mục: `trajectory_id`, nhãn dự đoán, b
     ⇒ strict end-state hash khác golden.
 - Kết luận: Rule 3 (task-level) — đề mơ hồ, nhiều đáp án hợp lệ. Action: **Exclude**.
 
-## 4. traj_009 — retail_013 (PASS, 2 user turn) — nhãn: Checker-Bug
+## 4. traj_009 — retail_013 (PASS, 2 user turn) — nhãn cuối: Simulator-Drift
 
 - Task: modify shipping address của `#W4279047`.
 - Bằng chứng:
@@ -48,8 +48,10 @@ trước khi viết detector. Mỗi mục: `trajectory_id`, nhãn dự đoán, b
     = hash projection `{order_id: status}` của DB **chưa đổi** (legacy chỉ soi status,
     không thấy đổi address).
   - Strict golden (address mới) ≠ strict end-state thực ⇒ strict re-check FAIL.
-- Kết luận: Rule 4(b) — legacy reward (1) mâu thuẫn strict re-check (fail) ⇒ **Checker-Bug**.
-  Action: **Patch Checker** (v0.3.1 strict checker đã sửa false positive; task giữ lại).
+- Ghi chú: đây cũng là minh họa false positive của checker cũ (legacy reward 1 vs strict 0).
+  Tuy nhiên theo precedence, rule 2 (Simulator-Drift — premature stop: stop token không có
+  closing marker ngay trước) đứng trước rule 4 (Checker-Bug), nên nhãn cuối là **Simulator-Drift**.
+- Kết luận: Rule 2 (premature stop). Action: **Flag**.
 
 ## 5. traj_051 — retail_008 (PASS, 1 user turn) — nhãn: Simulator-Drift
 
@@ -72,7 +74,7 @@ trước khi viết detector. Mỗi mục: `trajectory_id`, nhãn dự đoán, b
 | traj_016 | retail_024 | fail | Env-Flake | Rerun |
 | traj_005 | retail_016 | fail | Simulator-Drift | Flag |
 | traj_033 | retail_011 | fail | Ambiguous-Instruction | Exclude |
-| traj_009 | retail_013 | pass | Checker-Bug | Patch Checker |
+| traj_009 | retail_013 | pass | Simulator-Drift | Flag |
 | traj_051 | retail_008 | pass | Simulator-Drift | Flag |
 
 ## Ghi chú về checker cũ (v0.2.4 legacy projection)

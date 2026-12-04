@@ -48,53 +48,53 @@ Nộp kèm (để tái lập/chấm tự động): `slices/retail_dev_clean_task
 
 ### 0.3 Quy tắc bất biến (vi phạm = 0 điểm Gate tương ứng)
 
-- [ ] **KHÔNG sửa** bất kỳ file trong `benchmarks/tau2_bench_lite/` (tree hash so với `PIN.json`).
-- [ ] **KHÔNG sửa** `agent_harness/` trước C-M1 (release hash so với `agent_harness/PIN.json`).
-- [ ] **KHÔNG sửa** `slices/retail_dev_task_ids.json`, `slices/bfcl_fallback_task_ids.json`, `slices/reference_score.json`, `slices/SHA256SUMS`.
-- [ ] **KHÔNG commit** `.env`, API key, `.venv`.
-- [ ] Chỉ hoàn thành `TODO`; không chỉnh dữ liệu/đáp án tham chiếu để khớp kết quả.
+- [x] **KHÔNG sửa** bất kỳ file trong `benchmarks/tau2_bench_lite/` (tree hash so với `PIN.json`).
+- [x] **KHÔNG sửa** `agent_harness/` trước C-M1 (release hash so với `agent_harness/PIN.json`).
+- [x] **KHÔNG sửa** `slices/retail_dev_task_ids.json`, `slices/bfcl_fallback_task_ids.json`, `slices/reference_score.json`, `slices/SHA256SUMS`.
+- [x] **KHÔNG commit** `.env`, API key, `.venv`.
+- [x] Chỉ hoàn thành `TODO`; không chỉnh dữ liệu/đáp án tham chiếu để khớp kết quả.
 
 ### 0.4 Bảng theo dõi tiến độ TODO (40 TODO)
 
-- [ ] Pre-flight 1 — `eval_runner/runner.py` — budget cap cứng
-- [ ] Pre-flight 2 — `eval_runner/runner.py` — reset DB mỗi attempt
-- [ ] Pre-flight 3 — `lab20/preflight.py::verify_pilot`
-- [ ] Pre-flight 4 — `lab20/preflight.py::should_fallback`
-- [ ] Block 1.1 — `lab20/policy_rules.py::check_action`
-- [ ] Block 1.2 — `lab20/audit.py::successful_write_calls`
-- [ ] Block 1.3 — `lab20/audit.py::replay_end_state_hash`
-- [ ] Block 1.4 — `lab20/audit.py::golden_problems`
-- [ ] Block 1.5 — `lab20/audit.py::env_flake_evidence`
-- [ ] Block 1.6 — `lab20/audit.py::sim_drift_evidence`
-- [ ] Block 1.7 — `lab20/audit.py::robust_z`
-- [ ] Block 1.8 — `lab20/audit.py::triage`
-- [ ] Block 1.9 — `lab20/audit.py::label_trajectories` (strict re-check)
-- [ ] Block 1.10 — `lab20/audit.py::label_trajectories` (ambiguity rule)
-- [ ] Block 1.11 — `lab20/audit.py::label_trajectories` (final label + evidence)
-- [ ] Block 1.12 — `lab20/audit.py::cohen_kappa`
-- [ ] Block 1.13 — `lab20/audit.py::adjudicate`
-- [ ] Block 1.14 — `lab20/audit.py::exclusions`
-- [ ] Block 2.1 — `lab20/ofat.py::build_ofat_plan`
-- [ ] Block 2.2 — `lab20/ofat.py::validate_ofat_plan`
-- [ ] Block 2.3 — `lab20/ofat.py::final_attempts`
-- [ ] Block 2.4 — `lab20/ofat.py::run_ofat`
-- [ ] Block 2.5 — `lab20/ofat.py::attribution_table`
-- [ ] Block 2.6 — `lab20/ofat.py::commentary`
-- [ ] Block 3.1 — `lab20/metrics.py::pass_hat_k`
-- [ ] Block 3.2 — `lab20/metrics.py::per_task_counts`
-- [ ] Block 3.3 — `lab20/metrics.py::bootstrap_ci`
-- [ ] Block 3.4 — `lab20/metrics.py::wilson_ci`
-- [ ] Block 3.5 — `lab20/metrics.py::agent_cost_usd`
-- [ ] Block 3.6 — `lab20/metrics.py::sim_cost_usd`
-- [ ] Block 3.7 — `lab20/metrics.py::unit_economics`
-- [ ] Block 3.8 — `lab20/failures.py::classify_failure` (rules 5a, 4)
-- [ ] Block 3.9 — `lab20/failures.py::classify_failure` (rule 2)
-- [ ] Block 3.10 — `lab20/failures.py::classify_failure` (rule 1)
-- [ ] Block 3.11 — `lab20/failures.py::classify_failure` (rule 5b, 3, Other)
-- [ ] Block 3.12 — `lab20/failures.py::prioritise`
-- [ ] Block 3.13 — `lab20/manifest.py::compute_budget_cap`
-- [ ] Block 3.14 — `lab20/manifest.py::build_manifest`
-- [ ] Block 3.15 — `lab20/manifest.py::validate_manifest`
+- [x] Pre-flight 1 — `eval_runner/runner.py` — budget cap cứng
+- [x] Pre-flight 2 — `eval_runner/runner.py` — reset DB mỗi attempt
+- [x] Pre-flight 3 — `lab20/preflight.py::verify_pilot`
+- [x] Pre-flight 4 — `lab20/preflight.py::should_fallback`
+- [x] Block 1.1 — `lab20/policy_rules.py::check_action`
+- [x] Block 1.2 — `lab20/audit.py::successful_write_calls`
+- [x] Block 1.3 — `lab20/audit.py::replay_end_state_hash`
+- [x] Block 1.4 — `lab20/audit.py::golden_problems`
+- [x] Block 1.5 — `lab20/audit.py::env_flake_evidence`
+- [x] Block 1.6 — `lab20/audit.py::sim_drift_evidence`
+- [x] Block 1.7 — `lab20/audit.py::robust_z`
+- [x] Block 1.8 — `lab20/audit.py::triage`
+- [x] Block 1.9 — `lab20/audit.py::label_trajectories` (strict re-check)
+- [x] Block 1.10 — `lab20/audit.py::label_trajectories` (ambiguity rule)
+- [x] Block 1.11 — `lab20/audit.py::label_trajectories` (final label + evidence)
+- [x] Block 1.12 — `lab20/audit.py::cohen_kappa`
+- [x] Block 1.13 — `lab20/audit.py::adjudicate`
+- [x] Block 1.14 — `lab20/audit.py::exclusions`
+- [x] Block 2.1 — `lab20/ofat.py::build_ofat_plan`
+- [x] Block 2.2 — `lab20/ofat.py::validate_ofat_plan`
+- [x] Block 2.3 — `lab20/ofat.py::final_attempts`
+- [x] Block 2.4 — `lab20/ofat.py::run_ofat`
+- [x] Block 2.5 — `lab20/ofat.py::attribution_table`
+- [x] Block 2.6 — `lab20/ofat.py::commentary`
+- [x] Block 3.1 — `lab20/metrics.py::pass_hat_k`
+- [x] Block 3.2 — `lab20/metrics.py::per_task_counts`
+- [x] Block 3.3 — `lab20/metrics.py::bootstrap_ci`
+- [x] Block 3.4 — `lab20/metrics.py::wilson_ci`
+- [x] Block 3.5 — `lab20/metrics.py::agent_cost_usd`
+- [x] Block 3.6 — `lab20/metrics.py::sim_cost_usd`
+- [x] Block 3.7 — `lab20/metrics.py::unit_economics`
+- [x] Block 3.8 — `lab20/failures.py::classify_failure` (rules 5a, 4)
+- [x] Block 3.9 — `lab20/failures.py::classify_failure` (rule 2)
+- [x] Block 3.10 — `lab20/failures.py::classify_failure` (rule 1)
+- [x] Block 3.11 — `lab20/failures.py::classify_failure` (rule 5b, 3, Other)
+- [x] Block 3.12 — `lab20/failures.py::prioritise`
+- [x] Block 3.13 — `lab20/manifest.py::compute_budget_cap`
+- [x] Block 3.14 — `lab20/manifest.py::build_manifest`
+- [x] Block 3.15 — `lab20/manifest.py::validate_manifest`
 
 ---
 
@@ -112,9 +112,9 @@ Copy-Item .env.example .env
 pytest -q
 ```
 
-- [ ] `.venv` đã tạo và kích hoạt.
-- [ ] `pip install -r requirements.lock` chạy xong, không lỗi.
-- [ ] `pytest -q` chạy được (sẽ FAIL vì còn `NotImplementedError` — bình thường).
+- [x] `.venv` đã tạo và kích hoạt.
+- [x] `pip install -r requirements.lock` chạy xong, không lỗi.
+- [x] `pytest -q` chạy được (sẽ FAIL vì còn `NotImplementedError` — bình thường).
 
 > `.env` chỉ chứa khóa giả, lab chạy **offline**. Tuyệt đối không commit `.env`.
 
@@ -136,10 +136,10 @@ print('FAIL:',fails[:10]); print('PASS<=2 turn:',short_pass[:10])
 PY
 ```
 
-- [ ] Đã đọc tay **tối thiểu 5 trajectory**.
-- [ ] Trong đó có **≥ 2 ca FAIL** và **≥ 1 ca PASS có ≤ 2 user turn**.
-- [ ] Đã tạo `reports/manual_audit_notes.md`, mỗi ca ghi: `trajectory_id`, **nhãn**, **trích dẫn bằng chứng** (câu tool/user cụ thể, marker, hash...).
-- [ ] Notes nêu rõ vì sao checker cũ (legacy v0.2.4) có thể chấm sai.
+- [x] Đã đọc tay **tối thiểu 5 trajectory**.
+- [x] Trong đó có **≥ 2 ca FAIL** và **≥ 1 ca PASS có ≤ 2 user turn**.
+- [x] Đã tạo `reports/manual_audit_notes.md`, mỗi ca ghi: `trajectory_id`, **nhãn**, **trích dẫn bằng chứng** (câu tool/user cụ thể, marker, hash...).
+- [x] Notes nêu rõ vì sao checker cũ (legacy v0.2.4) có thể chấm sai.
 
 Gợi ý khung ghi:
 
@@ -171,9 +171,9 @@ if spent >= max_budget_usd or spent + max_attempt_usd > max_budget_usd:
     raise BudgetExceeded()
 ```
 
-- [ ] Đã thay `raise NotImplementedError("TODO(Pre-flight 1 ...`).
-- [ ] `max_attempt_usd` khởi tạo `0.0` nên attempt đầu tiên vẫn chạy; sau đó cập nhật `max_attempt_usd = max(...)`.
-- [ ] Test `test_runner_pilot_is_clean_and_budget_is_hard` pass (`attempts == 1`).
+- [x] Đã thay `raise NotImplementedError("TODO(Pre-flight 1 ...`).
+- [x] `max_attempt_usd` khởi tạo `0.0` nên attempt đầu tiên vẫn chạy; sau đó cập nhật `max_attempt_usd = max(...)`.
+- [x] Test `test_runner_pilot_is_clean_and_budget_is_hard` pass (`attempts == 1`).
 
 ### 2.2 TODO Pre-flight 2 — reset DB mỗi attempt
 
@@ -183,9 +183,9 @@ Gợi ý: gọi `env.reset()` ngay trước khi tính `initial_hash`. `reset()` 
 Clock mặc định không ảnh hưởng hash vì `_meta` bị loại (volatile); nếu muốn "clock riêng",
 gán `env.clock = lambda: seed` (giá trị nào cũng được, miễn không sửa `_meta`).
 
-- [ ] `env.reset()` được gọi mỗi attempt, trước `initial_hash = end_state_hash(env.db)`.
-- [ ] `initial_db_hash == fresh_db_hash()` cho mọi record.
-- [ ] Test `test_runner_resets_db_for_every_attempt_including_retries` pass.
+- [x] `env.reset()` được gọi mỗi attempt, trước `initial_hash = end_state_hash(env.db)`.
+- [x] `initial_db_hash == fresh_db_hash()` cho mọi record.
+- [x] Test `test_runner_resets_db_for_every_attempt_including_retries` pass.
 
 ### 2.3 TODO Pre-flight 3 — pilot check (`lab20/preflight.py::verify_pilot`)
 
@@ -231,9 +231,9 @@ for r in recs:
 return problems
 ```
 
-- [ ] Test `test_runner_pilot_is_clean_and_budget_is_hard`: `verify_pilot(...) == []`.
-- [ ] Test `test_verify_pilot_flags_dirty_db`: **đúng 1 vấn đề** và có chứa `task_id` bị sửa.
-- [ ] Lưu ý mỗi lỗi chỉ nên xuất hiện 1 lần cho 1 record để `len(probs) == 1` trong test.
+- [x] Test `test_runner_pilot_is_clean_and_budget_is_hard`: `verify_pilot(...) == []`.
+- [x] Test `test_verify_pilot_flags_dirty_db`: **đúng 1 vấn đề** và có chứa `task_id` bị sửa.
+- [x] Lưu ý mỗi lỗi chỉ nên xuất hiện 1 lần cho 1 record để `len(probs) == 1` trong test.
 
 ### 2.4 TODO Pre-flight 4 — fallback rule (`should_fallback`)
 
@@ -268,11 +268,11 @@ if longest > window_min:
 return False, f"longest simulator failure streak {longest:.1f} min (<= {window_min:g} min); spend within budget"
 ```
 
-- [ ] Log mặc định (`spend=0, budget=15`) → `False` và `reason` chứa `"min"`.
-- [ ] 17 event lỗi trải 16 phút → `True`.
-- [ ] 16 event trải **đúng 15 phút** → `False` (điều kiện là **>** 15).
-- [ ] Danh sách rỗng + `spent > budget` → `True`.
-- [ ] Test `test_should_fallback` pass.
+- [x] Log mặc định (`spend=0, budget=15`) → `False` và `reason` chứa `"min"`.
+- [x] 17 event lỗi trải 16 phút → `True`.
+- [x] 16 event trải **đúng 15 phút** → `False` (điều kiện là **>** 15).
+- [x] Danh sách rỗng + `spent > budget` → `True`.
+- [x] Test `test_should_fallback` pass.
 
 ### 2.5 Chạy và nghiệm thu Pre-flight
 
@@ -280,12 +280,12 @@ return False, f"longest simulator failure streak {longest:.1f} min (<= {window_m
 python -m lab20 preflight
 ```
 
-- [ ] `reports/preflight.json` được tạo; `ok: true`.
-- [ ] `pin.ok == true`, `harness_pin.ok == true`.
-- [ ] `lockfile.ok == true` (nếu mismatch: `pip install -r requirements.lock`).
-- [ ] Mọi `checksums` = true.
-- [ ] `pilot_problems == []`.
-- [ ] `fallback.use_bfcl_fallback` + lý do hợp lý.
+- [x] `reports/preflight.json` được tạo; `ok: true`.
+- [x] `pin.ok == true`, `harness_pin.ok == true`.
+- [x] `lockfile.ok == true` (nếu mismatch: `pip install -r requirements.lock`).
+- [x] Mọi `checksums` = true.
+- [x] `pilot_problems == []`.
+- [x] `fallback.use_bfcl_fallback` + lý do hợp lý.
 
 ---
 
@@ -345,9 +345,9 @@ def check_action(db, name, arguments):
     return []
 ```
 
-- [ ] `test_policy_rules` pass (đủ R0–R4, gồm `"No longer needed"` → R1).
-- [ ] `test_policy_rules_edge_cases` pass (item_ids rỗng, độ dài lệch, payment_history rỗng → R3).
-- [ ] Chỉ trả **1 rule id** cho mỗi action liên quan.
+- [x] `test_policy_rules` pass (đủ R0–R4, gồm `"No longer needed"` → R1).
+- [x] `test_policy_rules_edge_cases` pass (item_ids rỗng, độ dài lệch, payment_history rỗng → R3).
+- [x] Chỉ trả **1 rule id** cho mỗi action liên quan.
 
 ### 3.2 TODO Block 1.2 — successful write calls (`audit.py::successful_write_calls`)
 
@@ -360,7 +360,7 @@ def successful_write_calls(traj):
             if tc.get("name") in WRITE_TOOLS and not str(res).startswith("Error")]
 ```
 
-- [ ] `test_successful_write_calls_skips_errored_calls` pass (bỏ `call_1` lỗi 429, giữ `call_2`).
+- [x] `test_successful_write_calls_skips_errored_calls` pass (bỏ `call_1` lỗi 429, giữ `call_2`).
 
 ### 3.3 TODO Block 1.3 — replay end state (`audit.py::replay_end_state_hash`)
 
@@ -372,7 +372,7 @@ def replay_end_state_hash(traj):
     return end_state_hash(env.db)
 ```
 
-- [ ] Replay trên **env mới** (fresh DB), chỉ các write **thành công**.
+- [x] Replay trên **env mới** (fresh DB), chỉ các write **thành công**.
 
 ### 3.4 TODO Block 1.4 — golden answer check (`audit.py::golden_problems`)
 
@@ -403,7 +403,7 @@ def golden_problems(task):
     return problems
 ```
 
-- [ ] `test_golden_problems_on_valid_tasks_is_empty_for_most`: `0 < len(bad) <= 3` (vài task có golden sai = Checker-Bug).
+- [x] `test_golden_problems_on_valid_tasks_is_empty_for_most`: `0 < len(bad) <= 3` (vài task có golden sai = Checker-Bug).
 
 ### 3.5 TODO Block 1.5 — Env-Flake detector (`audit.py::env_flake_evidence`)
 
@@ -423,7 +423,7 @@ def env_flake_evidence(traj, strict_pass, fresh_hash, rules):
     return None
 ```
 
-- [ ] Chỉ bật khi strict re-check FAIL đối với nhánh (b).
+- [x] Chỉ bật khi strict re-check FAIL đối với nhánh (b).
 
 ### 3.6 TODO Block 1.6 — Simulator-Drift detector (`audit.py::sim_drift_evidence`)
 
@@ -457,7 +457,7 @@ def sim_drift_evidence(traj, task, fresh_db, rules):
     return None
 ```
 
-- [ ] `test_sim_drift_detectors` pass (foreign order id, premature stop, persona break; ca hợp lệ → None).
+- [x] `test_sim_drift_detectors` pass (foreign order id, premature stop, persona break; ca hợp lệ → None).
 
 ### 3.7 TODO Block 1.7 — robust z-score (`audit.py::robust_z`)
 
@@ -472,7 +472,7 @@ def robust_z(values):
     return [0.6745 * (v - med) / mad for v in values]
 ```
 
-- [ ] `test_robust_z_and_kappa`: `z[2]==0`, `z[4]>3.5`, `z[0]<0`; `[5,5,5] → [0,0,0]`.
+- [x] `test_robust_z_and_kappa`: `z[2]==0`, `z[4]>3.5`, `z[0]<0`; `[5,5,5] → [0,0,0]`.
 
 ### 3.8 TODO Block 1.8 — triage (`audit.py::triage`)
 
@@ -482,9 +482,9 @@ Priority mỗi `trajectory_id`:
 3. Mẫu ngẫu nhiên phần pass còn lại: `random.Random(seed).sample(sorted(remaining_ids), k)` với `k = min(random_sample_size, len(remaining))`.
 4. Phần pass còn lại.
 
-- [ ] `test_block1_outputs_shape`: tổng priority-3 == `random_sample_size` (10).
-- [ ] Mọi `raw_status == "fail"` có priority 1.
-- [ ] Dùng đúng `random.Random(seed)` với `seed = rules["triage"]["random_seed"]` để tái lập.
+- [x] `test_block1_outputs_shape`: tổng priority-3 == `random_sample_size` (10).
+- [x] Mọi `raw_status == "fail"` có priority 1.
+- [x] Dùng đúng `random.Random(seed)` với `seed = rules["triage"]["random_seed"]` để tái lập.
 
 ### 3.9 TODO Block 1.9–1.11 — labelling (`audit.py::label_trajectories`)
 
@@ -506,14 +506,14 @@ gán `Ambiguous-Instruction`.
 - Ghi row theo `AUDIT_COLUMNS` (`trajectory_id, task_id, raw_status, audit_label, action, evidence_note, triage_priority, strict_status`), **đúng thứ tự input**.
 - `evidence_note` **bắt buộc khác rỗng cho mọi nhãn**, nêu rõ lý do (id/hash/marker).
 
-- [ ] `test_block1_outputs_shape`: 60 row, 60 id phân biệt, đủ **5 nhãn**, mọi `evidence_note` khác rỗng, priority hợp lệ.
-- [ ] Mọi row `action == "Exclude"` có `task_id` trong exclusion log.
+- [x] `test_block1_outputs_shape`: 60 row, 60 id phân biệt, đủ **5 nhãn**, mọi `evidence_note` khác rỗng, priority hợp lệ.
+- [x] Mọi row `action == "Exclude"` có `task_id` trong exclusion log.
 
 ### 3.10 TODO Block 1.12 — Cohen's kappa (`audit.py::cohen_kappa`)
 
 `p_o` = tỉ lệ đồng ý; `p_e = Σ_label p_a(label)*p_b(label)`; nếu `p_e == 1` trả `1.0`; else `(p_o - p_e)/(1 - p_e)`.
 
-- [ ] `test_robust_z_and_kappa`: (1.0, 0.0, 0.5) cho 3 ca mẫu.
+- [x] `test_robust_z_and_kappa`: (1.0, 0.0, 0.5) cho 3 ca mẫu.
 
 ### 3.11 TODO Block 1.13 — adjudication (`audit.py::adjudicate`)
 
@@ -525,8 +525,8 @@ Với các traj được peer double-audit (`calibration/peer_audit_6.csv`, cộ
 Trả `(rows mới cùng thứ tự, adjudication rows, kappa trên nhãn GỐC)`.
 Adjudication row: `trajectory_id, primary_label, peer_label, final_label, rule` với `rule ∈ {"agree","ambiguity-wins","evidence-wins"}`.
 
-- [ ] `rows` giữ nguyên số lượng và thứ tự.
-- [ ] `kappa` tính trên nhãn trước adjudication.
+- [x] `rows` giữ nguyên số lượng và thứ tự.
+- [x] `kappa` tính trên nhãn trước adjudication.
 
 ### 3.12 TODO Block 1.14 — exclusion log (`audit.py::exclusions`)
 
@@ -534,8 +534,8 @@ Với mỗi task có ≥ 1 row action `Exclude`: `{"id", "reason", "trajectories
 `reason = "Ambiguous-Instruction"` nếu có row Ambiguous-Instruction, ngược lại `"Checker-Bug"`.
 `trajectories` = id các row Exclude (sorted). Sắp xếp theo `id`.
 
-- [ ] `audit_exclusions.json` có `cohen_kappa_double_audit` và `exclusions`.
-- [ ] `slices/retail_dev_clean_task_ids.json` = 50 − số task bị loại; không giao với `excluded`.
+- [x] `audit_exclusions.json` có `cohen_kappa_double_audit` và `exclusions`.
+- [x] `slices/retail_dev_clean_task_ids.json` = 50 − số task bị loại; không giao với `excluded`.
 
 ### 3.13 Chạy và nghiệm thu Audit
 
@@ -543,11 +543,11 @@ Với mỗi task có ≥ 1 row action `Exclude`: `{"id", "reason", "trajectories
 python -m lab20 audit
 ```
 
-- [ ] In ra `kappa=...` và danh sách task bị loại.
-- [ ] `reports/audit_60_trajectories.csv` có 60 dòng + header.
-- [ ] 5 nhãn đều xuất hiện trong slice.
-- [ ] `reports/audit_exclusions.json`, `reports/audit_label_stats.csv`, `reports/audit_adjudication.csv` tồn tại.
-- [ ] `slices/retail_dev_clean_task_ids.json` tồn tại.
+- [x] In ra `kappa=...` và danh sách task bị loại.
+- [x] `reports/audit_60_trajectories.csv` có 60 dòng + header.
+- [x] 5 nhãn đều xuất hiện trong slice.
+- [x] `reports/audit_exclusions.json`, `reports/audit_label_stats.csv`, `reports/audit_adjudication.csv` tồn tại.
+- [x] `slices/retail_dev_clean_task_ids.json` tồn tại.
 
 ---
 
@@ -582,14 +582,14 @@ def build_ofat_plan(local=None, ref=None):
     return plan
 ```
 
-- [ ] `[p["changed_factor"] for p in plan] == [None, "harness", "simulator", "model"]`.
+- [x] `[p["changed_factor"] for p in plan] == [None, "harness", "simulator", "model"]`.
 
 ### 4.2 TODO Block 2.2 — validate plan (`validate_ofat_plan`)
 
 Trả list lỗi: sai số run, Run 0 phải None; giữa run i-1 và i **đúng 1** FACTOR khác và bằng `changed_factor`;
 mỗi factor đổi **đúng 1 lần**; run cuối khác Run 0 ở mọi factor.
 
-- [ ] `test_ofat_plan_and_validation`: plan chuẩn `== []`; confounded và swapped đều báo lỗi.
+- [x] `test_ofat_plan_and_validation`: plan chuẩn `== []`; confounded và swapped đều báo lỗi.
 
 ### 4.3 TODO Block 2.3 — final attempts (`final_attempts`)
 
@@ -605,7 +605,7 @@ def final_attempts(records):
     return out
 ```
 
-- [ ] `test_final_attempts_uses_last_attempt`: `fin[("a",0)]["status"]=="pass"`, `len==2`, `score==(1,2)`.
+- [x] `test_final_attempts_uses_last_attempt`: `fin[("a",0)]["status"]=="pass"`, `len==2`, `score==(1,2)`.
 
 ### 4.4 TODO Block 2.4 — run OFAT (`run_ofat`)
 
@@ -633,8 +633,8 @@ if any(x != sets[0] for x in sets[1:]):
 return results
 ```
 
-- [ ] 4 run hoàn tất, cùng task set, không dừng sớm.
-- [ ] `runs/ofat/run0..run3/results.jsonl` + `summary.json` tồn tại.
+- [x] 4 run hoàn tất, cùng task set, không dừng sớm.
+- [x] `runs/ofat/run0..run3/results.jsonl` + `summary.json` tồn tại.
 
 ### 4.5 TODO Block 2.5 — attribution table (`attribution_table`)
 
@@ -646,8 +646,8 @@ Gap row: `delta_passes = passes_3 - passes_0`. Reference row lấy từ `referen
 Residual: `delta_passes = reference passes - passes_3`.
 Raise `AssertionError` nếu `sum(delta) != gap` (số nguyên) hoặc `trials/task_set` khác reference.
 
-- [ ] `test_attribution_sums_exactly`: `[7,-2,14]`, gap `19`, residual `0`; sai `task_set_sha256` → AssertionError.
-- [ ] Dùng `task_set_sha256` từ summary để đối chiếu reference.
+- [x] `test_attribution_sums_exactly`: `[7,-2,14]`, gap `19`, residual `0`; sai `task_set_sha256` → AssertionError.
+- [x] Dùng `task_set_sha256` từ summary để đối chiếu reference.
 
 ### 4.6 TODO Block 2.6 — commentary (`commentary`)
 
@@ -655,7 +655,7 @@ Một đoạn (Anh/Việt) **phải** nêu: pass^1 Run 0 và Run 3 + gap (điể
 **layer lớn nhất theo |Δ|** và rằng sửa nó là **priority #1**; residual so với reference.
 Grader tìm câu chứa `"priority #1"` và tên layer (`Harness`/`Simulator`/`Model`).
 
-- [ ] `test_attribution_sums_exactly`: câu chứa `priority #1` cũng chứa `"Model"` (với dữ liệu `[10,17,15,29]`, Δ_model=14 là lớn nhất).
+- [x] `test_attribution_sums_exactly`: câu chứa `priority #1` cũng chứa `"Model"` (với dữ liệu `[10,17,15,29]`, Δ_model=14 là lớn nhất).
 
 ### 4.7 Chạy và nghiệm thu OFAT
 
@@ -663,10 +663,10 @@ Grader tìm câu chứa `"priority #1"` và tên layer (`Harness`/`Simulator`/`M
 python -m lab20 ofat
 ```
 
-- [ ] `reports/ofat_attribution.csv` đủ 7 dòng (4 run + 3 summary).
-- [ ] `reports/waterfall_gap.png` tồn tại (waterfall + dashed line reference).
-- [ ] `reports/ofat_commentary.md` nêu đúng layer lớn nhất = priority #1.
-- [ ] Δ các run cộng đúng bằng gap.
+- [x] `reports/ofat_attribution.csv` đủ 7 dòng (4 run + 3 summary).
+- [x] `reports/waterfall_gap.png` tồn tại (waterfall + dashed line reference).
+- [x] `reports/ofat_commentary.md` nêu đúng layer lớn nhất = priority #1.
+- [x] Δ các run cộng đúng bằng gap.
 
 ---
 
@@ -687,8 +687,8 @@ python -m lab20 ofat
   ```
 - **3.4 `wilson_ci(successes, total, z=Z95)`**: công thức Wilson; `wilson_ci(8,10)` ≈ `(0.4902, 0.9433)`.
 
-- [ ] `test_pass_hat_k` pass (kể cả các ca raise).
-- [ ] `test_cis` pass (đúng 0.4902/0.9433; bootstrap tất định và chứa mean).
+- [x] `test_pass_hat_k` pass (kể cả các ca raise).
+- [x] `test_cis` pass (đúng 0.4902/0.9433; bootstrap tất định và chứa mean).
 
 ### 5.2 TODO Block 3.5–3.7 — unit economics
 
@@ -702,8 +702,8 @@ python -m lab20 ofat
   latency 1 trial = **tổng** `wall_clock_sec` của mọi attempt của trial đó); `full_run_cost_usd`.
   `n_solved == 0` → các giá trị per-solved = `float('inf')`.
 
-- [ ] `test_costs_resolve_alias_and_cached_tokens` pass.
-- [ ] `test_unit_economics_counts_failures_and_retries`: `n_solved=2, n_attempts=4, n_trials=3`, `p50=9.0`.
+- [x] `test_costs_resolve_alias_and_cached_tokens` pass.
+- [x] `test_unit_economics_counts_failures_and_retries`: `n_solved=2, n_attempts=4, n_trials=3`, `p50=9.0`.
 
 ### 5.3 TODO Block 3.8–3.11 — failure breakdown (`lab20/failures.py::classify_failure`)
 
@@ -760,7 +760,7 @@ def classify_failure(rec, task, rules, fresh_db=None):
     return "Other", "no rule matched"
 ```
 
-- [ ] `test_classify_failure_policy_violation`: bucket Policy, evidence chứa `"R1"`.
+- [x] `test_classify_failure_policy_violation`: bucket Policy, evidence chứa `"R1"`.
 
 ### 5.4 TODO Block 3.12 — prioritisation (`failures.py::prioritise`)
 
@@ -768,15 +768,15 @@ Một row / bucket trong `FAILURE_BUCKETS + [OTHER_BUCKET]`:
 `bucket, count, share (=count/tổng lỗi, round 4), leverage, priority_score (=share*leverage, round 4), rank`.
 `rank 1` = điểm cao nhất; tie: **count cao hơn trước**, rồi **tên bucket**. Sort theo rank.
 
-- [ ] `test_prioritise`: 6 row; rank1 = `FAILURE_BUCKETS[0]`; điểm 0.36 cho cả hạng 1 và 2; tie-break đúng.
+- [x] `test_prioritise`: 6 row; rank1 = `FAILURE_BUCKETS[0]`; điểm 0.36 cho cả hạng 1 và 2; tie-break đúng.
 
 ### 5.5 TODO Block 3.13–3.15 — manifest (`lab20/manifest.py`)
 
 - **3.13 `compute_budget_cap(full_run_cost_usd, sprint_plan)`**:
   `full_run_cost × (Σ full_runs + regression_runs) × (1 + safety_margin)`, **làm tròn LÊN cent**
   (round 6 chữ số trước khi ceil để tránh nhiễu float). Với sprint_plan: 3+3+2+1 = 9, margin 0.25.
-  - [ ] `compute_budget_cap(2.2645258, plan) == 25.48`.
-  - [ ] `compute_budget_cap(0.008, plan) == 0.09` (cẩn thận `9.000000000000002`; trừ epsilon hoặc dùng `Decimal`).
+  - [x] `compute_budget_cap(2.2645258, plan) == 25.48`.
+  - [x] `compute_budget_cap(0.008, plan) == 0.09` (cẩn thận `9.000000000000002`; trừ epsilon hoặc dùng `Decimal`).
 - **3.14 `build_manifest(...)`**: lấp **mọi** field theo template (đúng key, đúng thứ tự):
   - `benchmark.repo_commit_sha` ← `PIN.json` (chỉ khi tree hash còn khớp, else raise), `benchmark.name`,
     `task_ids_sha256` (sha256 của `retail_dev_task_ids.json` gốc, khớp `SHA256SUMS`), `total_tasks`, `evaluated_tasks` (sau loại trừ).
@@ -796,8 +796,8 @@ Một row / bucket trong `FAILURE_BUCKETS + [OTHER_BUCKET]`:
   - mỗi `audit_exclusions` có `id` và `reason ∈ {Ambiguous-Instruction, Checker-Bug}`.
   - `harness.dirty` **không** được là `True`.
 
-- [ ] `test_budget_cap_rounds_up_without_float_noise` pass.
-- [ ] `test_validate_manifest_rejects_latest` pass (mọi ca reject + ca tốt `== []`).
+- [x] `test_budget_cap_rounds_up_without_float_noise` pass.
+- [x] `test_validate_manifest_rejects_latest` pass (mọi ca reject + ca tốt `== []`).
 
 ### 5.6 Chạy Baseline và Manifest
 
@@ -806,10 +806,10 @@ python -m lab20 baseline
 python -m lab20 manifest --team <dinh_danh_ca_nhan>   # vd: NgoNgocHai-2A202603939
 ```
 
-- [ ] `reports/baseline_metrics.json`, `reports/failure_breakdown.csv`, `reports/failure_priority.csv` tồn tại.
-- [ ] `baseline_manifest.yaml` tạo thành công; `frozen_at` có timezone; `harness.dirty == false`.
-- [ ] `Other` share ≤ 15 % trong failure breakdown.
-- [ ] Không có `harness.dirty: true` (phải commit harness sạch trước khi freeze).
+- [x] `reports/baseline_metrics.json`, `reports/failure_breakdown.csv`, `reports/failure_priority.csv` tồn tại.
+- [x] `baseline_manifest.yaml` tạo thành công; `frozen_at` có timezone; `harness.dirty == false`.
+- [x] `Other` share ≤ 15 % trong failure breakdown.
+- [x] Không có `harness.dirty: true` (phải commit harness sạch trước khi freeze).
 
 ---
 
@@ -827,11 +827,11 @@ python -m lab20 report
 Quan trọng: nếu `report_individual.md` **đã có TEAM NOTE của bạn**, chạy lại report sẽ **không ghi đè** —
 bản mới vào `report_individual.generated.md`. Dùng `--force` để ghi đè có chủ đích.
 
-- [ ] `report_individual.md` tồn tại.
-- [ ] Điền **2 mục `TEAM NOTE`**:
+- [x] `report_individual.md` tồn tại.
+- [x] Điền **2 mục `TEAM NOTE`**:
   1. Giải thích 1 ca Checker-Bug và 1 ca Simulator-Drift bằng lời của bạn (trích trajectory).
   2. Với **top-2 bucket**, mô tả fix cụ thể sẽ ship ở N21 và metric kỳ vọng chuyển.
-- [ ] Không để report chỉ lặp số liệu ("Leaderboard Theatre").
+- [x] Không để report chỉ lặp số liệu ("Leaderboard Theatre").
 
 ### 6.2 Kiểm tra trước khi nộp
 
@@ -840,12 +840,12 @@ pytest -q
 python -m lab20 all --team <dinh_danh>
 ```
 
-- [ ] `pytest -q` **toàn bộ pass** (không chỉ một phần).
-- [ ] `reports/preflight.json` `ok: true`.
-- [ ] Đủ artefact bắt buộc ở mục 0.2.
-- [ ] `runs/` chứa pilot + ofat (run0–3) + baseline_dev.
-- [ ] Không có `.env`, key, `.venv` trong commit.
-- [ ] Tên repo đúng mẫu: `K5-<L3A|L3B>-Track3-Day20-HoTen-MSSV-AdvancedAgentEvaluationAndBenchmarking`.
+- [x] `pytest -q` **toàn bộ pass** (không chỉ một phần).
+- [x] `reports/preflight.json` `ok: true`.
+- [x] Đủ artefact bắt buộc ở mục 0.2.
+- [x] `runs/` chứa pilot + ofat (run0–3) + baseline_dev.
+- [x] Không có `.env`, key, `.venv` trong commit.
+- [x] Tên repo đúng mẫu: `K5-<L3A|L3B>-Track3-Day20-HoTen-MSSV-AdvancedAgentEvaluationAndBenchmarking`.
 - [ ] Commit + nộp link repo trên LMS **trước 23:59** (giờ Việt Nam).
 - [ ] Sẵn sàng giải thích với TA: nhãn trajectory, adjudication, Δ attribution, số liệu baseline, manifest.
 
